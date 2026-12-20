@@ -37,13 +37,13 @@
   "homepage": "https://github.com/TheMattBin/Geological-model#readme",
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "@playwright/test": "^1.65.2",
-    "@types/react": "^19.3.3",
+    "@playwright/test": "^1.66.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.0.0",
     "@types/three": "^0.187.0",
     "@vitejs/plugin-react": "^6.3.1",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.4"
   },
   "dependencies": {
     "prop-types": "^15.8.1",
